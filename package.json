@@ -1,6 +1,6 @@
 {
   "name": "@govuk-one-login/dpt-logging",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Standardised logging helper for GOV.UK One Login Lambda functions",
   "type": "module",
   "main": "dist/index.js",
@@ -22,7 +22,7 @@
     "@aws-lambda-powertools/logger": "^2.0.0",
     "@eslint/js": "^10.0.1",
     "@types/aws-lambda": "^8.10.145",
-    "@types/node": "^26.6.5",
+    "@types/node": "^24.19.4",
     "@typescript-eslint/parser": "^8.64.0",
     "eslint": "^10.7.0",
     "eslint-config-prettier": "^10.1.8",

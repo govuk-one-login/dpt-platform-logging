@@ -88,6 +88,8 @@ The custom `LogFormatter` class, exported for advanced use cases where you need 
 
 ## Development
 
+Requires Node.js 24 (see `.nvmrc`). If you use nvm, run `nvm use` first.
+
 ```bash
 npm install
 npm run build
