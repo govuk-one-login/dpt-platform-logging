@@ -5,7 +5,7 @@ import { OneLoginLogger } from './formatter.js'
 
 export const logger = new Logger({
   logFormatter: new OneLoginLogger(),
-  logLevel: (process.env.LOG_LEVEL as LogLevel) ?? 'DEBUG'
+  logLevel: (process.env.LOG_LEVEL as LogLevel) ?? 'INFO'
 })
 
 const CONTEXTUAL_KEYS = ['sourceQueue', 'sourceQueueName'] as const

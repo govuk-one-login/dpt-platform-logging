@@ -25,6 +25,18 @@ describe("logger", () => {
     expect(typeof logger.warn).toBe("function");
     expect(typeof logger.debug).toBe("function");
   });
+
+  it("defaults to INFO when LOG_LEVEL is not set", () => {
+    expect(process.env.LOG_LEVEL).toBeUndefined();
+    expect(logger.getLevelName()).toBe("INFO");
+  });
+
+  it("does not emit DEBUG logs by default", () => {
+    const spy = vi.spyOn(process.stdout, "write").mockImplementation(() => true);
+    logger.debug("should be suppressed");
+    expect(spy).not.toHaveBeenCalled();
+    spy.mockRestore();
+  });
 });
 
 describe("initialiseLogger", () => {

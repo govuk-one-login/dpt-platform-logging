@@ -68,7 +68,7 @@ Additional attributes passed as the second argument to any log call are appended
 
 | Environment Variable | Default | Description |
 |---|---|---|
-| `LOG_LEVEL` | `DEBUG` | Minimum log level (`DEBUG`, `INFO`, `WARN`, `ERROR`) |
+| `LOG_LEVEL` | `INFO` | Minimum log level (`DEBUG`, `INFO`, `WARN`, `ERROR`) |
 
 ## API
 
