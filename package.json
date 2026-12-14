@@ -1,6 +1,6 @@
 {
   "name": "@govuk-one-login/dpt-logging",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Standardised logging helper for GOV.UK One Login Lambda functions",
   "type": "module",
   "main": "dist/index.js",
